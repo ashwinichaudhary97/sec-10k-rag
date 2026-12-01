@@ -1,0 +1,17 @@
+[project]
+name = "sec10k-rag"
+version = "0.1.0"
+description = "Financial research over SEC 10-K filings using hybrid retrieval, reranking, and XBRL."
+readme = "README.md"
+authors = [
+    { name = "Ashwini" }
+]
+requires-python = ">=3.11.9"
+dependencies = []
+
+[project.scripts]
+sec10k-rag = "sec10k_rag:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
