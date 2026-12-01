@@ -29,9 +29,7 @@ def get_filing(ticker: str, accession: str) -> Filing:
         )
 
     if len(filings) != 1:
-        raise RuntimeError(
-            f"Expected one filing for {ticker}: {accession}"
-        )
+        raise RuntimeError(f"Expected one filing for {ticker}: {accession}")
 
     filing = filings.latest()
 
@@ -54,15 +52,12 @@ def acquire_filing(
     metadata_path = output / "metadata.json"
 
     if html_path.exists() and metadata_path.exists():
-        metadata = json.loads(
-            metadata_path.read_text(encoding="utf-8")
-        )
+        metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
 
         if (
             metadata["ticker"] == ticker
             and metadata["accession_number"] == accession
-            and sha256(html_path.read_bytes()).hexdigest()
-            == metadata["sha256"]
+            and sha256(html_path.read_bytes()).hexdigest() == metadata["sha256"]
         ):
             return output
 

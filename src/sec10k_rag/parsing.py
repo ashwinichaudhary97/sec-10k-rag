@@ -10,18 +10,12 @@ from sec2md.models import Page, Section
 
 def load_document(raw_dir: Path) -> bytes:
     """Load source HTML and verify its integrity."""
-    metadata = json.loads(
-        (raw_dir / "metadata.json").read_text(
-            encoding="utf-8"
-        )
-    )
+    metadata = json.loads((raw_dir / "metadata.json").read_text(encoding="utf-8"))
 
     html = (raw_dir / "filing.html").read_bytes()
 
     if sha256(html).hexdigest() != metadata["sha256"]:
-        raise RuntimeError(
-            "Source HTML integrity check failed."
-        )
+        raise RuntimeError("Source HTML integrity check failed.")
 
     return html
 

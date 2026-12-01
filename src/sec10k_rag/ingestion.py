@@ -18,17 +18,12 @@ def export_corpus(
     max_table_tokens: int = 2048,
 ) -> Path:
     """Export native SEC2MD chunks with filing provenance."""
-    inventory = json.loads(
-        manifest_path.read_text(encoding="utf-8")
-    )
+    inventory = json.loads(manifest_path.read_text(encoding="utf-8"))
 
     if not inventory:
         raise ValueError("Empty corpus manifest.")
 
-    accessions = [
-        record["accession_number"]
-        for record in inventory
-    ]
+    accessions = [record["accession_number"] for record in inventory]
 
     if len(accessions) != len(set(accessions)):
         raise ValueError("Duplicate filing accessions.")
@@ -68,15 +63,10 @@ def export_corpus(
                         chunk.embedding_text.encode("utf-8")
                     ).hexdigest()
 
-                    identity = (
-                        f"sec10k:{accession}:"
-                        f"{index}:{content_hash}"
-                    )
+                    identity = f"sec10k:{accession}:{index}:{content_hash}"
 
                     item = {
-                        "chunk_id": str(
-                            uuid5(NAMESPACE_URL, identity)
-                        ),
+                        "chunk_id": str(uuid5(NAMESPACE_URL, identity)),
                         "ticker": ticker,
                         "company": record["company"],
                         "cik": str(record["cik"]),
@@ -91,9 +81,7 @@ def export_corpus(
                         "num_tokens": chunk.num_tokens,
                         "has_table": chunk.has_table,
                         "page_range": chunk.page_range,
-                        "display_page_range": (
-                            chunk.display_page_range
-                        ),
+                        "display_page_range": (chunk.display_page_range),
                         "element_ids": chunk.element_ids,
                     }
 
@@ -102,24 +90,22 @@ def export_corpus(
                             item,
                             ensure_ascii=False,
                             allow_nan=False,
-                        ) + "\n"
+                        )
+                        + "\n"
                     ).encode("utf-8")
 
                     output.write(line)
                     digest.update(line)
 
                     counts["chunks"] += 1
-                    counts["table_chunks"] += int(
-                        chunk.has_table
-                    )
+                    counts["table_chunks"] += int(chunk.has_table)
 
                 counts["filings"] += 1
                 counts["pages"] += len(pages)
                 counts["sections"] += len(sections)
 
                 print(
-                    f"{ticker} FY{record['fiscal_year']}: "
-                    f"{len(chunks)} chunks",
+                    f"{ticker} FY{record['fiscal_year']}: {len(chunks)} chunks",
                     flush=True,
                 )
 
@@ -133,9 +119,7 @@ def export_corpus(
     metadata = {
         "schema_version": 1,
         "format": "jsonl",
-        "source_manifest_sha256": sha256(
-            manifest_path.read_bytes()
-        ).hexdigest(),
+        "source_manifest_sha256": sha256(manifest_path.read_bytes()).hexdigest(),
         "parser": {
             "name": "sec2md",
             "version": version("sec2md"),

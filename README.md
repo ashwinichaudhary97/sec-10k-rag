@@ -71,3 +71,33 @@ extraction is a separate processing path.
 
 Embedding, vector indexing, retrieval, reranking, and answer
 generation are not yet implemented.
+
+## Development and quality checks
+
+[![CI](https://github.com/ashwinichaudhary97/sec-10k-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/ashwinichaudhary97/sec-10k-rag/actions/workflows/ci.yml)
+
+Install the locked development environment:
+
+```powershell
+uv sync --locked
+```
+
+Run the local quality checks:
+
+```powershell
+uv run --locked ruff check src tests
+uv run --locked ruff format --check src tests
+uv run --locked pytest -v
+```
+
+The automated test suite covers filing acquisition,
+document integrity, native SEC2MD parsing and chunking,
+financial table preservation, deterministic corpus export,
+and XBRL extraction interfaces.
+
+Tests use synthetic fixtures and mocked SEC responses.
+They do not require credentials, downloaded filings,
+GPU resources, or live SEC requests.
+
+GitHub Actions runs linting, formatting checks, automated
+tests, and Gitleaks secret scanning on pushes and pull requests.
