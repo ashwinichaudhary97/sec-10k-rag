@@ -28,6 +28,14 @@ def export_corpus(
     if len(accessions) != len(set(accessions)):
         raise ValueError("Duplicate filing accessions.")
 
+    has_sector = any("sector" in record for record in inventory)
+
+    if has_sector and not all(
+        isinstance(record.get("sector"), str) and record["sector"].strip()
+        for record in inventory
+    ):
+        raise ValueError("Incomplete sector metadata.")
+
     output_dir.mkdir(parents=True, exist_ok=True)
 
     output_path = output_dir / "chunks.jsonl"
@@ -85,6 +93,9 @@ def export_corpus(
                         "element_ids": chunk.element_ids,
                     }
 
+                    if has_sector:
+                        item["sector"] = record["sector"]
+
                     line = (
                         json.dumps(
                             item,
@@ -117,7 +128,7 @@ def export_corpus(
         temporary_path.unlink(missing_ok=True)
 
     metadata = {
-        "schema_version": 1,
+        "schema_version": 2 if has_sector else 1,
         "format": "jsonl",
         "source_manifest_sha256": sha256(manifest_path.read_bytes()).hexdigest(),
         "parser": {

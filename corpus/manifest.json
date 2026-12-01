@@ -8,7 +8,8 @@
     "report_date": "2022-09-24",
     "filing_date": "2022-10-28",
     "accession_number": "0000320193-22-000108",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/0000320193-22-000108-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AAPL",
@@ -19,7 +20,8 @@
     "report_date": "2023-09-30",
     "filing_date": "2023-11-03",
     "accession_number": "0000320193-23-000106",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/0000320193-23-000106-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AAPL",
@@ -30,7 +32,8 @@
     "report_date": "2024-09-28",
     "filing_date": "2024-11-01",
     "accession_number": "0000320193-24-000123",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/0000320193-24-000123-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AAPL",
@@ -41,7 +44,8 @@
     "report_date": "2025-09-27",
     "filing_date": "2025-10-31",
     "accession_number": "0000320193-25-000079",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/0000320193-25-000079-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "ABBV",
@@ -52,7 +56,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-17",
     "accession_number": "0001551152-23-000011",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000011/0001551152-23-000011-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115223000011/0001551152-23-000011-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "ABBV",
@@ -63,7 +68,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-20",
     "accession_number": "0001551152-24-000011",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115224000011/0001551152-24-000011-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115224000011/0001551152-24-000011-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "ABBV",
@@ -74,7 +80,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-14",
     "accession_number": "0001551152-25-000020",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115225000020/0001551152-25-000020-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115225000020/0001551152-25-000020-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "ABBV",
@@ -85,7 +92,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-20",
     "accession_number": "0001551152-26-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/0001551152-26-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/0001551152-26-000008-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "ADBE",
@@ -96,7 +104,8 @@
     "report_date": "2022-12-02",
     "filing_date": "2023-01-17",
     "accession_number": "0000796343-23-000007",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/0000796343-23-000007-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/0000796343-23-000007-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "ADBE",
@@ -107,7 +116,8 @@
     "report_date": "2023-12-01",
     "filing_date": "2024-01-17",
     "accession_number": "0000796343-24-000006",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/0000796343-24-000006-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/0000796343-24-000006-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "ADBE",
@@ -118,7 +128,8 @@
     "report_date": "2024-11-29",
     "filing_date": "2025-01-13",
     "accession_number": "0000796343-25-000004",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/0000796343-25-000004-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/0000796343-25-000004-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "ADBE",
@@ -129,7 +140,8 @@
     "report_date": "2025-11-28",
     "filing_date": "2026-01-15",
     "accession_number": "0000796343-26-000003",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000003/0000796343-26-000003-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AMD",
@@ -140,7 +152,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-27",
     "accession_number": "0000002488-23-000047",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/0000002488-23-000047-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/0000002488-23-000047-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AMD",
@@ -151,7 +164,8 @@
     "report_date": "2023-12-30",
     "filing_date": "2024-01-31",
     "accession_number": "0000002488-24-000012",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/0000002488-24-000012-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/0000002488-24-000012-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AMD",
@@ -162,7 +176,8 @@
     "report_date": "2024-12-28",
     "filing_date": "2025-02-05",
     "accession_number": "0000002488-25-000012",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/0000002488-25-000012-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/0000002488-25-000012-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AMD",
@@ -173,7 +188,8 @@
     "report_date": "2025-12-27",
     "filing_date": "2026-02-04",
     "accession_number": "0000002488-26-000018",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/0000002488-26-000018-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "AMZN",
@@ -184,7 +200,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-03",
     "accession_number": "0001018724-23-000004",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/0001018724-23-000004-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/0001018724-23-000004-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "AMZN",
@@ -195,7 +212,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-02",
     "accession_number": "0001018724-24-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/0001018724-24-000008-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "AMZN",
@@ -206,7 +224,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-07",
     "accession_number": "0001018724-25-000004",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/0001018724-25-000004-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "AMZN",
@@ -217,7 +236,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-06",
     "accession_number": "0001018724-26-000004",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/0001018724-26-000004-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "AXP",
@@ -228,7 +248,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-10",
     "accession_number": "0000004962-23-000006",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000006/0000004962-23-000006-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496223000006/0000004962-23-000006-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "AXP",
@@ -239,7 +260,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-09",
     "accession_number": "0000004962-24-000013",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/0000004962-24-000013-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496224000013/0000004962-24-000013-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "AXP",
@@ -250,7 +272,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-07",
     "accession_number": "0000004962-25-000016",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496225000016/0000004962-25-000016-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496225000016/0000004962-25-000016-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "AXP",
@@ -261,7 +284,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-06",
     "accession_number": "0000004962-26-000080",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/0000004962-26-000080-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/0000004962-26-000080-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "BKR",
@@ -272,7 +296,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-14",
     "accession_number": "0001701605-23-000044",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160523000044/0001701605-23-000044-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160523000044/0001701605-23-000044-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "BKR",
@@ -283,7 +308,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-05",
     "accession_number": "0001701605-24-000033",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160524000033/0001701605-24-000033-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160524000033/0001701605-24-000033-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "BKR",
@@ -294,7 +320,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-04",
     "accession_number": "0001701605-25-000035",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160525000035/0001701605-25-000035-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160525000035/0001701605-25-000035-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "BKR",
@@ -305,7 +332,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-05",
     "accession_number": "0001701605-26-000007",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/0001701605-26-000007-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1701605/000170160526000007/0001701605-26-000007-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "COST",
@@ -316,7 +344,8 @@
     "report_date": "2022-08-28",
     "filing_date": "2022-10-05",
     "accession_number": "0000909832-22-000021",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/0000909832-22-000021-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983222000021/0000909832-22-000021-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "COST",
@@ -327,7 +356,8 @@
     "report_date": "2023-09-03",
     "filing_date": "2023-10-11",
     "accession_number": "0000909832-23-000042",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/0000909832-23-000042-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983223000042/0000909832-23-000042-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "COST",
@@ -338,7 +368,8 @@
     "report_date": "2024-09-01",
     "filing_date": "2024-10-09",
     "accession_number": "0000909832-24-000049",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/0000909832-24-000049-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983224000049/0000909832-24-000049-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "COST",
@@ -349,7 +380,8 @@
     "report_date": "2025-08-31",
     "filing_date": "2025-10-08",
     "accession_number": "0000909832-25-000101",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983225000101/0000909832-25-000101-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "CSCO",
@@ -360,7 +392,8 @@
     "report_date": "2022-07-30",
     "filing_date": "2022-09-08",
     "accession_number": "0000858877-22-000013",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000013/0000858877-22-000013-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887722000013/0000858877-22-000013-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "CSCO",
@@ -371,7 +404,8 @@
     "report_date": "2023-07-29",
     "filing_date": "2023-09-07",
     "accession_number": "0000858877-23-000023",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887723000023/0000858877-23-000023-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887723000023/0000858877-23-000023-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "CSCO",
@@ -382,7 +416,8 @@
     "report_date": "2024-07-27",
     "filing_date": "2024-09-05",
     "accession_number": "0000858877-24-000017",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/0000858877-24-000017-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887724000017/0000858877-24-000017-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "CSCO",
@@ -393,7 +428,8 @@
     "report_date": "2025-07-26",
     "filing_date": "2025-09-03",
     "accession_number": "0000858877-25-000111",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/0000858877-25-000111-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/858877/000085887725000111/0000858877-25-000111-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "EMR",
@@ -404,7 +440,8 @@
     "report_date": "2022-09-30",
     "filing_date": "2022-11-14",
     "accession_number": "0000032604-22-000041",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260422000041/0000032604-22-000041-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260422000041/0000032604-22-000041-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "EMR",
@@ -415,7 +452,8 @@
     "report_date": "2023-09-30",
     "filing_date": "2023-11-13",
     "accession_number": "0000032604-23-000044",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260423000044/0000032604-23-000044-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260423000044/0000032604-23-000044-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "EMR",
@@ -426,7 +464,8 @@
     "report_date": "2024-09-30",
     "filing_date": "2024-11-12",
     "accession_number": "0000032604-24-000041",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260424000041/0000032604-24-000041-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260424000041/0000032604-24-000041-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "EMR",
@@ -437,7 +476,8 @@
     "report_date": "2025-09-30",
     "filing_date": "2025-11-10",
     "accession_number": "0000032604-25-000087",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000087/0000032604-25-000087-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/32604/000003260425000087/0000032604-25-000087-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "GS",
@@ -448,7 +488,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-24",
     "accession_number": "0000886982-23-000003",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000003/0000886982-23-000003-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000003/0000886982-23-000003-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "GS",
@@ -459,7 +500,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-23",
     "accession_number": "0000886982-24-000006",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/0000886982-24-000006-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/0000886982-24-000006-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "GS",
@@ -470,7 +512,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-27",
     "accession_number": "0000886982-25-000005",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/0000886982-25-000005-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/0000886982-25-000005-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "GS",
@@ -481,7 +524,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-25",
     "accession_number": "0000886982-26-000091",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/0000886982-26-000091-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/0000886982-26-000091-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "ITW",
@@ -492,7 +536,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-10",
     "accession_number": "0000049826-23-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982623000008/0000049826-23-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982623000008/0000049826-23-000008-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "ITW",
@@ -503,7 +548,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-09",
     "accession_number": "0000049826-24-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982624000008/0000049826-24-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982624000008/0000049826-24-000008-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "ITW",
@@ -514,7 +560,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-14",
     "accession_number": "0000049826-25-000007",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982625000007/0000049826-25-000007-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982625000007/0000049826-25-000007-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "ITW",
@@ -525,7 +572,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-13",
     "accession_number": "0000049826-26-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/0000049826-26-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/49826/000004982626000008/0000049826-26-000008-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "JNJ",
@@ -536,7 +584,8 @@
     "report_date": "2023-01-01",
     "filing_date": "2023-02-16",
     "accession_number": "0000200406-23-000016",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/0000200406-23-000016-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040623000016/0000200406-23-000016-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "JNJ",
@@ -547,7 +596,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-16",
     "accession_number": "0000200406-24-000013",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/0000200406-24-000013-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040624000013/0000200406-24-000013-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "JNJ",
@@ -558,7 +608,8 @@
     "report_date": "2024-12-29",
     "filing_date": "2025-02-13",
     "accession_number": "0000200406-25-000038",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/0000200406-25-000038-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040625000038/0000200406-25-000038-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "JNJ",
@@ -569,7 +620,8 @@
     "report_date": "2025-12-28",
     "filing_date": "2026-02-11",
     "accession_number": "0000200406-26-000016",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/0000200406-26-000016-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/0000200406-26-000016-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "KO",
@@ -580,7 +632,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-21",
     "accession_number": "0000021344-23-000011",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/0000021344-23-000011-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134423000011/0000021344-23-000011-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "KO",
@@ -591,7 +644,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-20",
     "accession_number": "0000021344-24-000009",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/0000021344-24-000009-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134424000009/0000021344-24-000009-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "KO",
@@ -602,7 +656,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-20",
     "accession_number": "0000021344-25-000011",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/0000021344-25-000011-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134425000011/0000021344-25-000011-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "KO",
@@ -613,7 +668,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-20",
     "accession_number": "0001628280-26-010047",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/21344/000162828026010047/0001628280-26-010047-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "MPC",
@@ -624,7 +680,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-23",
     "accession_number": "0001510295-23-000012",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029523000012/0001510295-23-000012-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029523000012/0001510295-23-000012-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "MPC",
@@ -635,7 +692,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-28",
     "accession_number": "0001510295-24-000015",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029524000015/0001510295-24-000015-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029524000015/0001510295-24-000015-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "MPC",
@@ -646,7 +704,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-27",
     "accession_number": "0001510295-25-000012",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/0001510295-25-000012-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029525000012/0001510295-25-000012-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "MPC",
@@ -657,7 +716,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-26",
     "accession_number": "0001510295-26-000009",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/0001510295-26-000009-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/0001510295-26-000009-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "MRK",
@@ -668,7 +728,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-24",
     "accession_number": "0001628280-23-005061",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828023005061/0001628280-23-005061-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828023005061/0001628280-23-005061-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "MRK",
@@ -679,7 +740,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-26",
     "accession_number": "0001628280-24-006850",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/0001628280-24-006850-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828024006850/0001628280-24-006850-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "MRK",
@@ -690,7 +752,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-25",
     "accession_number": "0001628280-25-007732",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/0001628280-25-007732-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000162828025007732/0001628280-25-007732-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "MRK",
@@ -701,7 +764,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-24",
     "accession_number": "0000310158-26-000063",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/0000310158-26-000063-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/0000310158-26-000063-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "MSFT",
@@ -712,7 +776,8 @@
     "report_date": "2022-06-30",
     "filing_date": "2022-07-28",
     "accession_number": "0001564590-22-026876",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/0001564590-22-026876-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/0001564590-22-026876-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "MSFT",
@@ -723,7 +788,8 @@
     "report_date": "2023-06-30",
     "filing_date": "2023-07-27",
     "accession_number": "0000950170-23-035122",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/0000950170-23-035122-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/0000950170-23-035122-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "MSFT",
@@ -734,7 +800,8 @@
     "report_date": "2024-06-30",
     "filing_date": "2024-07-30",
     "accession_number": "0000950170-24-087843",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/0000950170-24-087843-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/0000950170-24-087843-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "MSFT",
@@ -745,7 +812,8 @@
     "report_date": "2025-06-30",
     "filing_date": "2025-07-30",
     "accession_number": "0000950170-25-100235",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/0000950170-25-100235-index.html",
+    "sector": "technology"
   },
   {
     "ticker": "PFE",
@@ -756,7 +824,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-23",
     "accession_number": "0000078003-23-000024",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000024/0000078003-23-000024-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800323000024/0000078003-23-000024-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "PFE",
@@ -767,7 +836,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-22",
     "accession_number": "0000078003-24-000039",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800324000039/0000078003-24-000039-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800324000039/0000078003-24-000039-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "PFE",
@@ -778,7 +848,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-27",
     "accession_number": "0000078003-25-000054",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/0000078003-25-000054-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800325000054/0000078003-25-000054-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "PFE",
@@ -789,7 +860,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-26",
     "accession_number": "0000078003-26-000026",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/0000078003-26-000026-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "PG",
@@ -800,7 +872,8 @@
     "report_date": "2022-06-30",
     "filing_date": "2022-08-05",
     "accession_number": "0000080424-22-000064",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042422000064/0000080424-22-000064-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042422000064/0000080424-22-000064-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "PG",
@@ -811,7 +884,8 @@
     "report_date": "2023-06-30",
     "filing_date": "2023-08-04",
     "accession_number": "0000080424-23-000073",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000073/0000080424-23-000073-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042423000073/0000080424-23-000073-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "PG",
@@ -822,7 +896,8 @@
     "report_date": "2024-06-30",
     "filing_date": "2024-08-05",
     "accession_number": "0000080424-24-000083",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000083/0000080424-24-000083-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042424000083/0000080424-24-000083-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "PG",
@@ -833,7 +908,8 @@
     "report_date": "2025-06-30",
     "filing_date": "2025-08-04",
     "accession_number": "0000080424-25-000076",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/0000080424-25-000076-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042425000076/0000080424-25-000076-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "PNC",
@@ -844,7 +920,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-22",
     "accession_number": "0000713676-23-000020",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000020/0000713676-23-000020-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367623000020/0000713676-23-000020-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "PNC",
@@ -855,7 +932,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-21",
     "accession_number": "0000713676-24-000028",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367624000028/0000713676-24-000028-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367624000028/0000713676-24-000028-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "PNC",
@@ -866,7 +944,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-21",
     "accession_number": "0000713676-25-000027",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367625000027/0000713676-25-000027-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367625000027/0000713676-25-000027-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "PNC",
@@ -877,7 +956,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-20",
     "accession_number": "0000713676-26-000020",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/0000713676-26-000020-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/713676/000071367626000020/0000713676-26-000020-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "SCHW",
@@ -888,7 +968,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-24",
     "accession_number": "0000316709-23-000009",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000009/0000316709-23-000009-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670923000009/0000316709-23-000009-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "SCHW",
@@ -899,7 +980,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-23",
     "accession_number": "0000316709-24-000018",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000018/0000316709-24-000018-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670924000018/0000316709-24-000018-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "SCHW",
@@ -910,7 +992,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-26",
     "accession_number": "0000316709-25-000010",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000010/0000316709-25-000010-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670925000010/0000316709-25-000010-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "SCHW",
@@ -921,7 +1004,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-25",
     "accession_number": "0000316709-26-000009",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/0000316709-26-000009-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/316709/000031670926000009/0000316709-26-000009-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "SLB",
@@ -932,7 +1016,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-01-25",
     "accession_number": "0001564590-23-000762",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000156459023000762/0001564590-23-000762-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000156459023000762/0001564590-23-000762-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "SLB",
@@ -943,7 +1028,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-01-24",
     "accession_number": "0000950170-24-006884",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000095017024006884/0000950170-24-006884-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000095017024006884/0000950170-24-006884-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "SLB",
@@ -954,7 +1040,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-01-22",
     "accession_number": "0000950170-25-007638",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000095017025007638/0000950170-25-007638-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000095017025007638/0000950170-25-007638-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "SLB",
@@ -965,7 +1052,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-01-23",
     "accession_number": "0001193125-26-021017",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/0001193125-26-021017-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/87347/000119312526021017/0001193125-26-021017-index.html",
+    "sector": "energy_industrial"
   },
   {
     "ticker": "TFC",
@@ -976,7 +1064,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-28",
     "accession_number": "0000092230-23-000034",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223023000034/0000092230-23-000034-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223023000034/0000092230-23-000034-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "TFC",
@@ -987,7 +1076,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-27",
     "accession_number": "0000092230-24-000010",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223024000010/0000092230-24-000010-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223024000010/0000092230-24-000010-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "TFC",
@@ -998,7 +1088,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-25",
     "accession_number": "0000092230-25-000020",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223025000020/0000092230-25-000020-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223025000020/0000092230-25-000020-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "TFC",
@@ -1009,7 +1100,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-02-24",
     "accession_number": "0000092230-26-000030",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/0000092230-26-000030-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/92230/000009223026000030/0000092230-26-000030-index.html",
+    "sector": "finance"
   },
   {
     "ticker": "UNH",
@@ -1020,7 +1112,8 @@
     "report_date": "2022-12-31",
     "filing_date": "2023-02-24",
     "accession_number": "0000731766-23-000008",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176623000008/0000731766-23-000008-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176623000008/0000731766-23-000008-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "UNH",
@@ -1031,7 +1124,8 @@
     "report_date": "2023-12-31",
     "filing_date": "2024-02-28",
     "accession_number": "0000731766-24-000081",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000081/0000731766-24-000081-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176624000081/0000731766-24-000081-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "UNH",
@@ -1042,7 +1136,8 @@
     "report_date": "2024-12-31",
     "filing_date": "2025-02-27",
     "accession_number": "0000731766-25-000063",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/0000731766-25-000063-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176625000063/0000731766-25-000063-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "UNH",
@@ -1053,7 +1148,8 @@
     "report_date": "2025-12-31",
     "filing_date": "2026-03-02",
     "accession_number": "0000731766-26-000062",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/0000731766-26-000062-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000062/0000731766-26-000062-index.html",
+    "sector": "healthcare"
   },
   {
     "ticker": "WMT",
@@ -1064,7 +1160,8 @@
     "report_date": "2022-01-31",
     "filing_date": "2022-03-18",
     "accession_number": "0000104169-22-000012",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/0000104169-22-000012-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416922000012/0000104169-22-000012-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "WMT",
@@ -1075,7 +1172,8 @@
     "report_date": "2023-01-31",
     "filing_date": "2023-03-17",
     "accession_number": "0000104169-23-000020",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000020/0000104169-23-000020-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416923000020/0000104169-23-000020-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "WMT",
@@ -1086,7 +1184,8 @@
     "report_date": "2024-01-31",
     "filing_date": "2024-03-15",
     "accession_number": "0000104169-24-000056",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/0000104169-24-000056-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416924000056/0000104169-24-000056-index.html",
+    "sector": "consumer"
   },
   {
     "ticker": "WMT",
@@ -1097,6 +1196,7 @@
     "report_date": "2025-01-31",
     "filing_date": "2025-03-14",
     "accession_number": "0000104169-25-000021",
-    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.html"
+    "source_url": "https://www.sec.gov/Archives/edgar/data/104169/000010416925000021/0000104169-25-000021-index.html",
+    "sector": "consumer"
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "format": "jsonl",
-  "source_manifest_sha256": "e474a78508d72feaacb0fea43d26bb3a7e8676aa02e8b0684e125287208e08fc",
+  "source_manifest_sha256": "fc22916568af92533e40a21712eaaac923bf51c0c629ef580a6840bc3d53e9c7",
   "parser": {
     "name": "sec2md",
     "version": "0.1.25"
@@ -19,6 +19,13 @@
     "pages": 11707,
     "sections": 2190
   },
-  "sha256": "fda9b822a6e0559a86361b1f3bd2a40efc2af1ab7744a778facd8539be357d13",
-  "size_bytes": 128181438
+  "sha256": "0031a61636f8964faec7f13b7bf82d2b00e093be8479548a325e97218db1b9c4",
+  "size_bytes": 128772060,
+  "enrichment": {
+    "fields_added": [
+      "sector"
+    ],
+    "taxonomy": "project_defined",
+    "parent_corpus_sha256": "fda9b822a6e0559a86361b1f3bd2a40efc2af1ab7744a778facd8539be357d13"
+  }
 }

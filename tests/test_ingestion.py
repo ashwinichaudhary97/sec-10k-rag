@@ -57,6 +57,8 @@ def test_reproducible_export(
     )
 
     assert metadata == second_metadata
+    assert metadata["schema_version"] == 1
+    assert all("sector" not in row for row in rows)
     assert metadata["sha256"] == sha256(content).hexdigest()
     assert metadata["size_bytes"] == len(content)
     assert metadata["counts"]["filings"] == 1
@@ -122,3 +124,91 @@ def test_failed_export_cleans_temporary_file(
 
     assert not (output_dir / "chunks.jsonl.tmp").exists()
     assert existing.read_bytes() == b"previous valid export"
+
+
+def test_sector_enrichment(
+    tmp_path,
+    raw_filing,
+    corpus_manifest,
+):
+    raw_root = raw_filing.parent.parent
+
+    original = ingestion.export_corpus(
+        manifest_path=corpus_manifest,
+        raw_root=raw_root,
+        output_dir=tmp_path / "original",
+    )
+
+    records = json.loads(corpus_manifest.read_text(encoding="utf-8"))
+
+    for record in records:
+        record["sector"] = "technology"
+
+    enriched_manifest = tmp_path / "enriched_manifest.json"
+    enriched_manifest.write_text(
+        json.dumps(records),
+        encoding="utf-8",
+    )
+
+    enriched = ingestion.export_corpus(
+        manifest_path=enriched_manifest,
+        raw_root=raw_root,
+        output_dir=tmp_path / "enriched",
+    )
+
+    original_rows = [
+        json.loads(line) for line in original.read_text(encoding="utf-8").splitlines()
+    ]
+
+    enriched_rows = [
+        json.loads(line) for line in enriched.read_text(encoding="utf-8").splitlines()
+    ]
+
+    assert len(original_rows) == len(enriched_rows)
+
+    for original_row, enriched_row in zip(original_rows, enriched_rows, strict=True):
+        assert enriched_row.pop("sector") == "technology"
+        assert enriched_row == original_row
+
+    metadata = json.loads(
+        (enriched.parent / "metadata.json").read_text(encoding="utf-8")
+    )
+
+    assert metadata["schema_version"] == 2
+    assert metadata["sha256"] == sha256(enriched.read_bytes()).hexdigest()
+
+
+@pytest.mark.parametrize("sector", [None, "", " ", 123])
+def test_invalid_sector_rejected(tmp_path, filing_record, sector):
+    manifest = tmp_path / "manifest.json"
+
+    manifest.write_text(
+        json.dumps([{**filing_record, "sector": sector}]),
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="Incomplete sector metadata"):
+        ingestion.export_corpus(
+            manifest_path=manifest,
+            output_dir=tmp_path / "processed",
+        )
+
+
+def test_partial_sector_metadata_rejected(tmp_path, filing_record):
+    manifest = tmp_path / "manifest.json"
+
+    manifest.write_text(
+        json.dumps(
+            [
+                {**filing_record, "sector": "technology"},
+                {**filing_record, "accession_number": "different"},
+            ]
+        ),
+        encoding="utf-8",
+    )
+
+    with pytest.raises(ValueError, match="Incomplete sector metadata"):
+        ingestion.export_corpus(
+            manifest_path=manifest,
+            output_dir=tmp_path / "processed",
+        )
