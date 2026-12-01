@@ -6,6 +6,8 @@ from hashlib import sha256
 from pathlib import Path
 
 from edgar import Company, Filing, set_identity
+from edgar.httprequests import download_file
+from edgar.sgml.sgml_parser import SECHTMLResponseError
 
 
 def get_filing(ticker: str, accession: str) -> Filing:
@@ -62,7 +64,19 @@ def acquire_filing(
             return output
 
     filing = get_filing(ticker, accession)
-    html = filing.html()
+    try:
+        html = filing.html()
+    except SECHTMLResponseError:
+        document = filing.primary_document
+        if not document:
+            raise RuntimeError("Primary document unavailable.") from None
+
+        accession_path = filing.accession_no.replace("-", "")
+        url = (
+            f"https://www.sec.gov/Archives/edgar/data/"
+            f"{filing.cik}/{accession_path}/{document}"
+        )
+        html = download_file(url)
 
     if not isinstance(html, str) or "<html" not in html.lower():
         raise RuntimeError("Invalid filing HTML.")

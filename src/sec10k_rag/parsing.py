@@ -40,7 +40,6 @@ def parse_document(
         filing_type="10-K",
     )
 
-    if not sections:
-        raise RuntimeError("No extracted sections.")
+    # Section detection is optional for full-document chunking.
 
     return pages, sections

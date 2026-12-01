@@ -48,12 +48,13 @@ def test_empty_pages_rejected(monkeypatch, raw_filing):
         parsing.parse_document(raw_filing)
 
 
-def test_empty_sections_rejected(monkeypatch, raw_filing):
+def test_empty_sections_allowed(monkeypatch, raw_filing):
     monkeypatch.setattr(
         parsing,
         "extract_sections",
         Mock(return_value=[]),
     )
 
-    with pytest.raises(RuntimeError, match="No extracted sections"):
-        parsing.parse_document(raw_filing)
+    pages, sections = parsing.parse_document(raw_filing)
+    assert pages
+    assert not sections

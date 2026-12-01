@@ -203,3 +203,62 @@ def test_invalid_html_rejected(
             filing_record["accession_number"],
             root=tmp_path,
         )
+
+
+def test_acquire_filing_uses_primary_document_fallback(monkeypatch, tmp_path):
+    import json
+    from hashlib import sha256
+    from types import SimpleNamespace
+
+    from sec10k_rag import acquisition
+
+    accession = "0001510295-23-000012"
+    html = "<html><body>Test filing</body></html>"
+
+    expected_url = (
+        "https://www.sec.gov/Archives/edgar/data/"
+        "1510295/000151029523000012/mpc-20221231.htm"
+    )
+
+    calls = []
+
+    def fail_html():
+        raise acquisition.SECHTMLResponseError("Simulated SGML failure")
+
+    def download(url):
+        calls.append(url)
+        return html
+
+    filing = SimpleNamespace(
+        html=fail_html,
+        primary_document="mpc-20221231.htm",
+        accession_no=accession,
+        cik=1510295,
+        form="10-K",
+        filing_date="2023-02-24",
+        homepage_url=expected_url,
+    )
+
+    monkeypatch.setattr(acquisition, "get_filing", lambda *_: filing)
+
+    monkeypatch.setattr(
+        acquisition,
+        "Company",
+        lambda *_: SimpleNamespace(name="Marathon Petroleum"),
+    )
+
+    monkeypatch.setattr(acquisition, "download_file", download)
+
+    output = acquisition.acquire_filing("MPC", accession, root=tmp_path)
+
+    assert calls == [expected_url]
+    assert (output / "filing.html").read_text(encoding="utf-8") == html
+
+    metadata = json.loads((output / "metadata.json").read_text(encoding="utf-8"))
+
+    assert metadata["accession_number"] == accession
+    assert metadata["sha256"] == sha256(html.encode("utf-8")).hexdigest()
+
+    assert acquisition.acquire_filing("MPC", accession, root=tmp_path) == output
+
+    assert calls == [expected_url]

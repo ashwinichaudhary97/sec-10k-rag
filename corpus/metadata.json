@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "format": "jsonl",
+  "source_manifest_sha256": "e474a78508d72feaacb0fea43d26bb3a7e8676aa02e8b0684e125287208e08fc",
+  "parser": {
+    "name": "sec2md",
+    "version": "0.1.25"
+  },
+  "chunking": {
+    "strategy": "full_document",
+    "chunk_size": 512,
+    "chunk_overlap": 128,
+    "max_table_tokens": 2048
+  },
+  "counts": {
+    "chunks": 24847,
+    "table_chunks": 9110,
+    "filings": 100,
+    "pages": 11707,
+    "sections": 2190
+  },
+  "sha256": "fda9b822a6e0559a86361b1f3bd2a40efc2af1ab7744a778facd8539be357d13",
+  "size_bytes": 128181438
+}
