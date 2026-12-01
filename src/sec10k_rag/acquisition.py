@@ -17,7 +17,16 @@ def get_filing(ticker: str, accession: str) -> Filing:
         form="10-K",
         accession_number=accession,
         amendments=False,
+        trigger_full_load=False,
     )
+
+    if len(filings) == 0:
+        filings = company.get_filings(
+            form="10-K",
+            accession_number=accession,
+            amendments=False,
+            trigger_full_load=True,
+        )
 
     if len(filings) != 1:
         raise RuntimeError(
