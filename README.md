@@ -44,3 +44,30 @@ These results establish ingestion and structural validation,
 not retrieval accuracy or financial question-answering accuracy.
 
 Next milestone: embedding model evaluation and hybrid retrieval.
+
+## Package structure
+
+```text
+src/sec10k_rag/
+??? __init__.py
+??? acquisition.py
+??? parsing.py
+??? chunking.py
+??? xbrl_extraction.py
+??? ingestion.py
+```
+
+| Module | Responsibility |
+| --- | --- |
+| `acquisition.py` | Acquire SEC 10-K filings and source metadata using EdgarTools. |
+| `parsing.py` | Load and verify local HTML, parse documents, and extract sections using SEC2MD. |
+| `chunking.py` | Generate native SEC2MD chunks with configurable chunk size, overlap, and table token limits. |
+| `xbrl_extraction.py` | Extract structured income statements, balance sheets, and cash flow statements using EdgarTools XBRL. |
+| `ingestion.py` | Coordinate parsing and chunking and export a reproducible JSONL corpus. |
+
+The narrative ingestion pipeline uses full-document chunking
+to retain context across section boundaries. Structured XBRL
+extraction is a separate processing path.
+
+Embedding, vector indexing, retrieval, reranking, and answer
+generation are not yet implemented.
